@@ -1,7 +1,7 @@
 #                                        Hi 👋 I'm Rahul!<br/>
 
 # 💫 About Me:
-I am a senior year computer science student at Arizona State University, passionate about exploring the realms of coding, machine learning and building new application.<br/>
+22, CS @ASU, SWE @Microsoft<br/>
 
 
 # 🌐 Connect with me:
